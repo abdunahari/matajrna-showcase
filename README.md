@@ -1,116 +1,116 @@
 
-<!-- THE DEVELOPER / PROJECT EDITION 001 -->
+<!-- THE DEVELOPER — PREMIUM BLACK EDITION -->
+<!-- MATAJRNA / PROJECT SERIES 001 -->
 
-<h1 align="center">MATAJRNA</h1>
 
-<h3 align="center">
-Multi-Vendor E-Commerce Platform
-</h3>
+<!-- 01 / THE COVER -->
 
 <p align="center">
-  Designed & Developed by Abdullah Al-Nahari
+  <img
+    src="./assets/01-cover.svg"
+    width="100%"
+    alt="MATAJRNA — Multi-Vendor E-Commerce Platform"
+  />
+</p>
+
+
+<!-- PLATFORM PREVIEW -->
+
+<p align="center">
+  <a href="https://matajrna.online">
+    <img
+      src="./assets/platform-preview.webp"
+      width="100%"
+      alt="MATAJRNA Desktop and Mobile Experience"
+    />
+  </a>
 </p>
 
 <p align="center">
   <a href="https://matajrna.online">
-    <img src="https://img.shields.io/badge/LIVE_WEBSITE-D51C60?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+    <img
+      src="https://img.shields.io/badge/LIVE_WEBSITE-D51C60?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"
+      alt="Live Website"
+    />
   </a>
-  <img src="https://img.shields.io/badge/SOURCE_CODE-PRIVATE-101012?style=for-the-badge&logo=github"/>
-  <img src="https://img.shields.io/badge/PROJECT-001-D51C60?style=for-the-badge"/>
+
+  <img
+    src="https://img.shields.io/badge/SOURCE_CODE-PRIVATE-101012?style=for-the-badge&amp;logo=github"
+    alt="Private Source Code"
+  />
 </p>
 
----
 
-## 01 / THE CONCEPT
-
-MATAJRNA is a multi-vendor e-commerce platform
-that enables businesses and individuals to create,
-manage, and operate their own online stores.
-
-The platform integrates customer-facing storefronts,
-merchant dashboards, and centralized administration
-into a unified digital commerce experience.
-
-## 02 / THE TECHNOLOGY
+<!-- 02 / THE CONCEPT -->
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,php,vue,ts,js,mysql,vite,html,css,git&theme=dark"/>
+  <img
+    src="./assets/02-overview.svg"
+    width="100%"
+    alt="The Concept"
+  />
 </p>
 
-## 03 / THE FEATURES
 
-### Storefront Experience
-
-- Store discovery
-- Product browsing
-- Product categories
-- Offers and promotions
-- Shopping cart
-- Checkout and order placement
-
-### Merchant Dashboard
-
-- Store management
-- Product management
-- Inventory management
-- Order management
-- Store customization
-- Invoice generation
-
-### Super Admin
-
-- Merchant management
-- Store management
-- Subscription management
-- Pricing plans
-- Platform categories
-- Platform promotions
-- Order notifications
-- Platform settings
-
-## 04 / THE ARCHITECTURE
-
-```mermaid
-flowchart TD
-    A[Customer] --> B[Online Storefront]
-    C[Merchant] --> D[Merchant Dashboard]
-    E[Super Admin] --> F[Administration Dashboard]
-
-    B --> G[Laravel Application]
-    D --> G
-    F --> G
-
-    G --> H[(MySQL Database)]
-
-    classDef premium fill:#101012,stroke:#D51C60,color:#F4EFEC
-    class A,B,C,D,E,F,G,H premium
-```
-
-## 05 / THE DEVELOPER
-
-**Abdullah Al-Nahari**
-
-Software Developer | Full-Stack Web Developer
-
-- Project Role: Sole Developer
-- Backend Development
-- Frontend Development
-- Database Design
-- System Architecture
-
-## 06 / LIVE EXPERIENCE
-
-Visit the platform:
-
-https://matajrna.online
-
----
+<!-- 03 / THE FEATURES -->
 
 <p align="center">
+  <img
+    src="./assets/03-features.svg"
+    width="100%"
+    alt="The Features"
+  />
+</p>
+
+
+<!-- 04 / THE TECHNOLOGY -->
+
+<p align="center">
+  <img
+    src="./assets/04-technology.svg"
+    width="100%"
+    alt="The Technology"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=laravel,php,vue,ts,mysql,vite,html,css,git&amp;theme=dark"
+    alt="Technology Stack"
+  />
+</p>
+
+
+<!-- 05 / THE CONNECTION -->
+
+<p align="center">
+  <img
+    src="./assets/05-connection.svg"
+    width="100%"
+    alt="The Connection"
+  />
+</p>
+
+<p align="center">
+
   <a href="https://github.com/abdunahari">
-    <img src="https://img.shields.io/badge/DEVELOPER_PROFILE-101012?style=for-the-badge&logo=github&logoColor=white"/>
+    <img
+      src="https://img.shields.io/badge/DEVELOPER_PROFILE-101012?style=for-the-badge&amp;logo=github&amp;logoColor=white"
+      alt="Developer Profile"
+    />
   </a>
+
+  <a href="https://matajrna.online">
+    <img
+      src="https://img.shields.io/badge/VISIT_PLATFORM-D51C60?style=for-the-badge"
+      alt="Visit Platform"
+    />
+  </a>
+
 </p>
+
+
+<!-- MAGAZINE FOOTER -->
 
 <p align="center">
   <sub>
@@ -119,7 +119,10 @@ https://matajrna.online
     PROJECT SERIES / 001
     <br/>
     CODE / CRAFT / BUILD / REPEAT
-    <br/>
+    <br/><br/>
     © 2026 Abdullah Al-Nahari
   </sub>
 </p>
+
+
+<!-- END OF PROJECT EDITION 001 -->
