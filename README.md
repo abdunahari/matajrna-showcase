@@ -39,6 +39,7 @@
 </p>
 
 
+
 <!-- 04 / THE TECHNOLOGY -->
 
 <p align="center">
@@ -46,8 +47,22 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,php,vue,ts,mysql,vite,html,css,git&amp;theme=dark" alt="Technology Stack"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="48" alt="Laravel"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="48" alt="PHP"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="48" alt="Vue.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="48" alt="TypeScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="48" alt="MySQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="48" alt="Vite"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="48" alt="HTML5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="48" alt="CSS3"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48" alt="Git"/>
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Inertia.js-101012?style=for-the-badge&amp;logo=inertia&amp;logoColor=D51C60" alt="Inertia.js"/>
+</p>
+
 
 
 <!-- 05 / THE CONNECTION -->
